@@ -3,7 +3,7 @@
  * Plugin Name:       Italian Flat Tax for WooCommerce
  * Plugin URI:        https://www.davidemancuso.studio/plugin-wp/regime-forfettario-woocommerce/
  * Description:       Automatically adds a fee of €2.00 (revenue stamp) for orders over €77.47.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.7
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -22,10 +22,10 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 /**
  * Currently plugin version.
- * Start at version 1.0.0 and use SemVer - https://semver.org
+ * Start at version 1.0.1 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define( 'ITFTW_VERSION', '1.0.0' );
+define( 'ITFTW_VERSION', '1.0.1' );
 
 /**
  * The code that runs during plugin activation.

@@ -1,10 +1,10 @@
 === Italian Flat Tax for WooCommerce ===
 Contributors: davidemancuso
 Tags: flat tax, regime forfettario
-Tested up to: 6.8
+Tested up to: 7.0
 Tested up to PHP: 8.3
 Requires Plugins:  woocommerce
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -58,7 +58,13 @@ No, the plugin seamlessly integrates with WooCommerce and automatically calculat
 = 1.0.3 =
 * Removed old translations and added a README.txt
 
+= 1.0.4 =
+* Declared compatibility with WordPress 7.0.
+
 == Upgrade Notice ==
+
+= 1.0.4 =
+Compatibility update for WordPress 7.0. No functional changes.
 
 = 1.0.0 =
 First release of the plugin. Automatically applies a €2.00 stamp duty tax for orders exceeding €77.47.

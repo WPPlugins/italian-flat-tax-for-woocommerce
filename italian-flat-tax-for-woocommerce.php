@@ -3,9 +3,9 @@
  * Plugin Name:       Italian Flat Tax for WooCommerce
  * Plugin URI:        https://www.davidemancuso.studio/plugin-wp/regime-forfettario-woocommerce/
  * Description:       Automatically adds a fee of €2.00 (revenue stamp) for orders over €77.47.
- * Version:           1.0.5
+ * Version:           1.0.6
  * Requires at least: 6.7
- * Tested up to:      7.1
+ * Tested up to:      7.2
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
  * Author:            Davide Mancuso
@@ -15,6 +15,9 @@
  * Text Domain:       italian-flat-tax-for-woocommerce
  * Domain Path:       /languages
  */
+
+use ITFTW\Activator;
+use ITFTW\Deactivator;
 
 // If this file is called directly, abort.
 if ( ! defined( 'ABSPATH' ) ) {
@@ -26,7 +29,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  * Start at version 1.0.1 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define( 'ITFTW_VERSION', '1.0.5' );
+define( 'ITFTW_VERSION', '1.0.6' );
 
 /**
  * The code that runs during plugin activation.
@@ -34,7 +37,7 @@ define( 'ITFTW_VERSION', '1.0.5' );
  */
 function itftw_activate() {
 	require_once plugin_dir_path( __FILE__ ) . 'includes/class-italian-flat-tax-for-woocommerce-activator.php';
-	ITFTW_Activator::activate();
+	Activator::activate();
 }
 
 /**
@@ -43,7 +46,7 @@ function itftw_activate() {
  */
 function itftw_deactivate() {
 	require_once plugin_dir_path( __FILE__ ) . 'includes/class-italian-flat-tax-for-woocommerce-deactivator.php';
-	ITFTW_Deactivator::deactivate();
+	Deactivator::deactivate();
 }
 
 register_activation_hook( __FILE__, 'itftw_activate' );

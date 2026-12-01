@@ -1,10 +1,10 @@
 === Italian Flat Tax for WooCommerce ===
 Contributors: davidemancuso
 Tags: flat tax, regime forfettario
-Tested up to: 7.1
+Tested up to: 7.2
 Tested up to PHP: 8.3
 Requires Plugins:  woocommerce
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -64,7 +64,13 @@ No, the plugin seamlessly integrates with WooCommerce and automatically calculat
 = 1.0.5 =
 * Declared compatibility with WordPress 7.1.
 
+= 1.0.6 =
+* Declared compatibility with WordPress 7.2.
+
 == Upgrade Notice ==
+
+= 1.0.6 =
+Compatibility update for WordPress 7.2. No functional changes.
 
 = 1.0.5 =
 Compatibility update for WordPress 7.1. No functional changes.

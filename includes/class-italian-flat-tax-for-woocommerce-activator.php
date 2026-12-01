@@ -1,5 +1,7 @@
 <?php
 
+namespace ITFTW;
+
 /**
  * Fired during plugin activation
  *
@@ -19,7 +21,7 @@
  * @package    Italian_Flat_Tax_For_Woocommerce
  * @subpackage Italian_Flat_Tax_For_Woocommerce/includes
  */
-class ITFTW_Activator {
+class Activator {
 
 	/**
 	 * Short Description. (use period)
